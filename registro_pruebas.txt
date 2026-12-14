@@ -1,0 +1,5 @@
+s {'X_pct': 71.22159573647556, 'Tsal_K': 889.8249093230801, 'DeltaP_Pa': 28.583536341931904, 'W99_kg': 2.9628371448421844}
+h {'X_pct': 0.8288944529491699, 'Tsal_K': 675.7258968946036, 'DeltaP_Pa': 20.06475821067579, 'W99_kg': nan}
+54 escenarios; 15 sin excursiones térmicas detectadas, todos Hh. Pruebas del motor aprobadas.
+Sintaxis de app.py, modelo_pfr.py y verificar_modelo.py: correcta (py_compile).
+Interfaz Streamlit: pendiente de prueba interactiva; Streamlit no estaba instalado y la instalación fue bloqueada por falta de conexión a PyPI en este entorno.
